@@ -102,17 +102,6 @@ Spring Boot Backend
 
 ---
 
-# Future Scope
-
-- AI-powered Study Assistant
-- Cloud Backup
-- Notifications
-- Analytics Dashboard
-- Kubernetes Deployment
-- CI/CD Pipeline
-
----
-
 # Author
 
 **Aman Dubey**
@@ -121,8 +110,4 @@ B.Tech CSE (AI & ML)
 
 AKTU
 
----
 
-## License
-
-This project is created for educational and internship purposes.
